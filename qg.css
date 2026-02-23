@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{ 
+    width: 100%; 
+    height: 100%;
+
+}   
+.container{ 
+    width: 50%; 
+    margin: 40px auto;
+} 
+
+#topbar{ 
+    height: 60px;
+    background-color: navy;
+    color: white; 
+    display: flex; 
+    padding: 10px 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+.all-quotes{ 
+    background-color: rgb(223, 180, 39); 
+    color: black;
+    border-radius: 5px;
+    padding: 10px;
+} 
+h1{ 
+    padding: 10px;
+    text-align: center;
+} 
+.quote-box{ 
+    background-color: rgb(255 255 255);
+    border-radius: 25px;
+    margin: 30px 0;
+    padding: 30px; 
+    box-shadow: 0 8px 20px rgb(0,0,0,0.08);
+} 
+.inner-box{ 
+    background-color: rgb(230 230 230);
+    padding: 40px; 
+    border-radius: 20px;
+} 
+.quote-text{ 
+    text-align: center; 
+    font-size: 22px; 
+    font-weight: 600;
+}
+.quote-author{  
+    text-align: right;
+    margin-top: 10px;
+} 
+.generator{ 
+     width: 100%;
+     margin: 20px 0; 
+     border-radius: 8px; 
+     padding: 10px; 
+     background-color:rgb(223, 180, 39); 
+     border: none; 
+     font-weight: 600;
+} 
+#new-quote{ 
+    width: 100%;
+    border-radius: 5px; 
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 5px;
+} 
+#new-quote-author{  
+    width: 400px; 
+    border-radius: 5px;
+    margin-top: 10px; 
+    padding: 5px;
+} 
+.add-quotes{  
+    width: 300px;
+    height: 30px; 
+    margin-top: 10px; 
+    background-color: rgb(223, 180, 39);
+    border-radius: 5px;
+    padding: 5px;
+}  
+.in-btn-box{ 
+    display: flex;
+    gap: 50px;
+} 
+p{ 
+    margin-top: 10px;
+} 
+body{ 
+    font-family: Arial, sans-serif; 
+    background-color: #f4f4f4;
+} 
